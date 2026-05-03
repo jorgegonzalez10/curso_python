@@ -1,0 +1,5 @@
+# Las variables deben ser en minusculas, nunca comenzar por un numero, tambien si esta compuesta por dos palabras deben estar separadas por un _ ejemplo course_python, y tambien pueden comenzar por un guion bajo _
+
+# las constantes igual son variables que por convencion las escribimos en mayuscula para diferenciarlas en el flujo del programa, esto significa que al ver un nombre de variable en mayuscula, nos hacemos la idea que el dato que contiene no se puede cambiar
+
+PI = 3.1416

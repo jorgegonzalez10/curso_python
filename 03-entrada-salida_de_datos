@@ -1,0 +1,9 @@
+# mostrar datos por pantalla
+#print("hola mundo")
+#print("hola mundo\n estoy aprendiendo python")
+
+# entrada de datos por el teclado
+
+name = input("cual es tu nombre: ")
+print("bienvenido " + name)
+print(f"bienvenido, {name}") #interpolacion en python, Nombre en python formated string

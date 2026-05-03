@@ -1,0 +1,13 @@
+# este es un comentario de unn linea
+
+"""
+  Este es un comentario
+  multi
+  linea
+"""
+
+documento = """
+    el siguiente documento
+    tiene
+    esto
+"""
